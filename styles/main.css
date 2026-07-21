@@ -1,10 +1,10 @@
 /* ============================================================
-   MFL Dance School — Design System v2
+   MFL Dance School — Design System v3 (Claymorphism)
    Palette: M=Yellow (#FFD000) · F=Red (#FF3D3D) · L=Blue (#2B82FF)
    Style: Bright, Playful, Fun
    ============================================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Barlow:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@300;400;500;600;700;800;900&family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Barlow:wght@300;400;500;600;700&display=swap');
 
 /* ─── Custom Properties ─────────────────────────────────── */
 :root {
@@ -41,9 +41,10 @@
   --clr-text-light: #8888AA;
   --clr-border:     #E8E8F0;
 
-  /* Typography */
-  --font-display: 'Barlow Condensed', sans-serif;
-  --font-body:    'Barlow', sans-serif;
+  /* Typography — Skill: Fredoka (headings) + Nunito (body) */
+  --font-display: 'Fredoka', 'Barlow Condensed', sans-serif;
+  --font-body:    'Nunito', 'Barlow', sans-serif;
+  --font-util:    'Nunito', sans-serif;
 
   /* Spacing */
   --sp-xs:  0.5rem;
@@ -79,7 +80,7 @@
   /* Layout */
   --container-max: 1280px;
   --section-gap:   6rem;
-  --nav-h:         80px;
+  --nav-h:         136px; /* 3-row header: utility(32) + actions(52) + nav(52) */
 }
 
 /* ─── Reset ─── */

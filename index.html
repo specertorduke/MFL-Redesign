@@ -1,25 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Move For Life — Hong Kong's favourite children's dance school. Little Movers, Move Monkeys, Baby Rave events, Holiday Camps & Kids Parties. Book a free trial today!" />
+  <meta name="description"
+    content="Move For Life — Hong Kong's favourite children's dance school. Little Movers, Move Monkeys, Baby Rave events, Holiday Camps & Kids Parties. Book a free trial today!" />
   <title>Move For Life (MFL) — Dance. Play. Shine. 🎶</title>
   <link rel="stylesheet" href="styles/main.css" />
   <link rel="stylesheet" href="styles/components.css" />
 </head>
+
 <body>
 
   <!-- ══ MOBILE MENU ══════════════════════════════════════ -->
   <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigation menu">
     <button class="mobile-close" id="mobileClose" aria-label="Close menu">&times;</button>
-    <nav aria-label="Mobile navigation" style="display:flex;flex-direction:column;align-items:center;gap:0.375rem;width:100%;max-width:320px;">
-      <a href="#home"       class="nav-link" onclick="closeMobile()">Home</a>
-      <a href="#programs"   class="nav-link" onclick="closeMobile()">Class Schedule</a>
-      <a href="#camps"      class="nav-link" onclick="closeMobile()">Holiday Camps</a>
-      <a href="#baby-rave"  class="nav-link" onclick="closeMobile()">Performances &amp; Events</a>
-      <a href="#parties"    class="nav-link" onclick="closeMobile()">Kids Parties</a>
-      <a href="#schools"    class="nav-link" onclick="closeMobile()">Programs for Schools</a>
+    <nav aria-label="Mobile navigation"
+      style="display:flex;flex-direction:column;align-items:center;gap:0.375rem;width:100%;max-width:320px;">
+      <a href="#home" class="nav-link" onclick="closeMobile()">Home</a>
+      <a href="#programs" class="nav-link" onclick="closeMobile()">Class Schedule</a>
+      <a href="#camps" class="nav-link" onclick="closeMobile()">Holiday Camps</a>
+      <a href="#baby-rave" class="nav-link" onclick="closeMobile()">Performances &amp; Events</a>
+      <a href="#parties" class="nav-link" onclick="closeMobile()">Kids Parties</a>
+      <a href="#schools" class="nav-link" onclick="closeMobile()">Programs for Schools</a>
     </nav>
     <div style="display:flex;gap:0.5rem;flex-wrap:wrap;justify-content:center;margin-top:1.25rem;">
       <a href="#enroll" class="cta-pill cta-pill-trial" onclick="closeMobile()">Book a Trial</a>
@@ -38,50 +42,56 @@
           <!-- EN flag (UK) -->
           <button class="lang-btn active" aria-pressed="true" aria-label="English">
             <svg class="lang-flag" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <rect width="60" height="40" fill="#012169"/>
-              <path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/>
-              <path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="4"/>
-              <path d="M30,0 L30,40 M0,20 L60,20" stroke="#fff" stroke-width="12"/>
-              <path d="M30,0 L30,40 M0,20 L60,20" stroke="#C8102E" stroke-width="8"/>
+              <rect width="60" height="40" fill="#012169" />
+              <path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8" />
+              <path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="4" />
+              <path d="M30,0 L30,40 M0,20 L60,20" stroke="#fff" stroke-width="12" />
+              <path d="M30,0 L30,40 M0,20 L60,20" stroke="#C8102E" stroke-width="8" />
             </svg>
             EN
           </button>
           <div class="lang-divider" aria-hidden="true"></div>
-          <!-- ZA flag (South Africa) -->
-          <button class="lang-btn" aria-label="South African English">
-            <svg class="lang-flag" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <rect width="60" height="40" fill="#007A4D"/>
-              <path d="M0,0 L0,40 L20,20 Z" fill="#000"/>
-              <path d="M0,0 L0,40 L18,20 Z" fill="#FFB81C"/>
-              <rect y="0" width="60" height="12" fill="#007A4D"/>
-              <rect y="28" width="60" height="12" fill="#007A4D"/>
-              <rect y="12" width="60" height="16" fill="#fff"/>
-              <rect y="14" width="60" height="12" fill="#DE3831"/>
-            </svg>
-            ZA
-          </button>
-          <div class="lang-divider" aria-hidden="true"></div>
+          <!-- ZA flag (China) -->
           <!-- ZH flag (China) -->
-          <button class="lang-btn" aria-label="Chinese">
+          <button class="lang-btn" aria-label="Chinese (Simplified)">
             <svg class="lang-flag" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <rect width="60" height="40" fill="#DE2910"/>
-              <polygon points="12,6 13.8,11.5 19.5,11.5 15,14.9 16.9,20.4 12,17 7.1,20.4 9,14.9 4.5,11.5 10.2,11.5" fill="#FFDE00"/>
+              <rect width="60" height="40" fill="#DE2910" />
+              <polygon points="12,6 13.8,11.5 19.5,11.5 15,14.9 16.9,20.4 12,17 7.1,20.4 9,14.9 4.5,11.5 10.2,11.5"
+                fill="#FFDE00">
             </svg>
             ZH
+          </button>
+          <div class="lang-divider" aria-hidden="true"></div>
+          <!-- ZH flag (Hongkong) -->
+          <!-- HK flag (Hong Kong) -->
+          <button class="lang-btn" aria-label="Cantonese / Hong Kong">
+            <svg class="lang-flag" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="60" height="40" fill="#DE2910" />
+              <circle cx="18" cy="20" r="12" fill="#fff" />
+              <polygon points="18,8 19.8,14 25.5,14 21,17.9 22.9,23.4 18,20 13.1,23.4 15,17.9 10.5,14 16.2,14"
+                fill="#DE2910" />
+            </svg>
+            HK
           </button>
         </div>
         <!-- Utility links -->
         <div class="utility-links">
           <a href="#" class="utility-link">
             About Us
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M9 18l6-6-6-6" />
+            </svg>
           </a>
           <a href="#" class="utility-link">Blog
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M9 18l6-6-6-6" />
+            </svg>
           </a>
           <a href="#enroll" class="utility-link">Contact Us</a>
           <a href="#" class="utility-link">FAQ
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M9 18l6-6-6-6" />
+            </svg>
           </a>
           <a href="#" class="utility-link">Ts &amp; Cs</a>
         </div>
@@ -95,10 +105,8 @@
         <a href="#home" class="header-logo" aria-label="Move For Life — Go to homepage">
           <img
             src="https://static.wixstatic.com/media/18e6c8_76d6858faf5149e985fbb55a6cc4455c~mv2.jpg/v1/fill/w_180,h_180,lg_1,usm_0.66_1.00_0.01/18e6c8_76d6858faf5149e985fbb55a6cc4455c~mv2.jpg"
-            alt="Move For Life logo"
-            class="header-logo-img"
-            onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
-          />
+            alt="Move For Life logo" class="header-logo-img"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
           <!-- Text fallback if CDN image fails -->
           <div class="header-logo-fallback" style="display:none;" aria-hidden="true">
             <span class="logo-m-text">m</span><span class="logo-f-text">f</span><span class="logo-l-text">l</span>
@@ -109,19 +117,33 @@
         <!-- Primary CTA Buttons (Claymorphism style) -->
         <div class="header-cta-group">
           <a href="#enroll" class="cta-pill cta-pill-trial" id="nav-trial-btn">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              aria-hidden="true">
+              <path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" />
+            </svg>
             Book a Trial
           </a>
           <a href="#programs" class="cta-pill cta-pill-class" id="nav-class-btn">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              aria-hidden="true">
+              <path d="M12 5v14M5 12l7 7 7-7" />
+            </svg>
             Book a Class
           </a>
           <a href="#" class="cta-pill cta-pill-zone" id="nav-zone-btn">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
             Student Zone
           </a>
           <a href="#camps" class="cta-pill cta-pill-camp" id="nav-camp-btn">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 2L2 19h20L12 2z"/><path d="M12 10v4"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              aria-hidden="true">
+              <path d="M12 2L2 19h20L12 2z" />
+              <path d="M12 10v4" />
+            </svg>
             Book Summer Camp
           </a>
           <!-- Hamburger for mobile -->
@@ -153,34 +175,65 @@
                 <div>
                   <div class="mega-col-header">Little Movers · Ages 1–5</div>
                   <a href="#little-movers" class="mega-item" role="menuitem">
-                    <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></span>
+                    <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M12 8v4l3 3" />
+                      </svg></span>
                     Class Info
                   </a>
                   <a href="#" class="mega-item" role="menuitem">
-                    <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
+                    <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <rect x="3" y="4" width="18" height="18" rx="2" />
+                        <path d="M16 2v4M8 2v4M3 10h18" />
+                      </svg></span>
                     Year Calendar
                   </a>
                   <a href="#" class="mega-item" role="menuitem">
-                    <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+                    <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path
+                          d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                      </svg></span>
                     Term Dates &amp; Fees
                   </a>
                   <a href="#locations" class="mega-item" role="menuitem">
-                    <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                    <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                        <circle cx="12" cy="10" r="3" />
+                      </svg></span>
                     Locations
                   </a>
                 </div>
                 <div>
                   <div class="mega-col-header">Move Monkeys · Ages 6+</div>
                   <a href="#move-monkeys" class="mega-item" role="menuitem">
-                    <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></span>
+                    <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+                        <circle cx="9" cy="7" r="4" />
+                        <path d="M23 21v-2a4 4 0 00-3-3.87" />
+                        <path d="M16 3.13a4 4 0 010 7.75" />
+                      </svg></span>
                     Referral Program
                   </a>
                   <a href="#" class="mega-item" role="menuitem">
-                    <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></span>
+                    <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path
+                          d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                      </svg></span>
                     Private Classes
                   </a>
                   <a href="#" class="mega-item" role="menuitem">
-                    <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
+                    <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3" />
+                        <line x1="12" y1="17" x2="12.01" y2="17" />
+                      </svg></span>
                     FAQ
                   </a>
                 </div>
@@ -196,7 +249,10 @@
             </span>
             <div class="mega-menu" role="menu" aria-label="Holiday Camps submenu">
               <a href="#camps" class="mega-item" role="menuitem">
-                <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 19h20L12 2z"/></svg></span>
+                <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <path d="M12 2L2 19h20L12 2z" />
+                  </svg></span>
                 Summer Camp 2026
               </a>
             </div>
@@ -210,24 +266,44 @@
             </span>
             <div class="mega-menu" role="menu" aria-label="Performances and Events submenu">
               <a href="#baby-rave" class="mega-item" role="menuitem">
-                <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></span>
+                <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <path
+                      d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                  </svg></span>
                 All Performances
               </a>
               <a href="#showcase" class="mega-item" role="menuitem">
-                <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+                <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <polygon
+                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                  </svg></span>
                 Annual Showcase
               </a>
               <div class="mega-divider" aria-hidden="true"></div>
               <a href="#showcase" class="mega-item" role="menuitem">
-                <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></span>
+                <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M12 8v4l3 3" />
+                  </svg></span>
                 Disney Performance
               </a>
               <a href="#" class="mega-item" role="menuitem">
-                <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></span>
+                <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <rect x="3" y="11" width="18" height="11" rx="2" />
+                    <path d="M7 11V7a5 5 0 0110 0v4" />
+                  </svg></span>
                 Disney Members Area
               </a>
               <a href="#baby-rave" class="mega-item" role="menuitem">
-                <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></span>
+                <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                  </svg></span>
                 Baby Rave Events
               </a>
             </div>
@@ -241,11 +317,19 @@
             </span>
             <div class="mega-menu" role="menu" aria-label="Kids Parties submenu">
               <a href="#parties" class="mega-item" role="menuitem">
-                <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7H4a2 2 0 00-2 2v10a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></span>
+                <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <path d="M20 7H4a2 2 0 00-2 2v10a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z" />
+                    <path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2" />
+                  </svg></span>
                 Entertainment Packages
               </a>
               <a href="#parties" class="mega-item" role="menuitem">
-                <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
+                <span class="mega-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+                    <polyline points="9 22 9 12 15 12 15 22" />
+                  </svg></span>
                 Venue Hire
               </a>
             </div>
@@ -275,8 +359,8 @@
       </div>
 
       <h1 class="display-xl hero-title">
-        <span class="line-y">Move.</span><br/>
-        <span class="line-r">Feel.</span><br/>
+        <span class="line-y">Move.</span><br />
+        <span class="line-r">Feel.</span><br />
         <span class="line-b">Live!</span>
       </h1>
 
@@ -287,7 +371,10 @@
 
       <div class="hero-actions">
         <a href="#enroll" class="btn btn-yellow btn-lg" id="hero-enroll-btn">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            aria-hidden="true">
+            <path d="M12 5v14M5 12l7 7 7-7" />
+          </svg>
           Book a Free Trial!
         </a>
         <a href="#programs" class="btn btn-outline-dark btn-lg">See All Classes</a>
@@ -318,7 +405,12 @@
         </div>
         <div class="hero-chip hero-chip-2" aria-label="5000+ students">
           <div class="hero-chip-icon chip-red" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 00-3-3.87" />
+              <path d="M16 3.13a4 4 0 010 7.75" />
+            </svg>
           </div>
           <div>
             <div class="hero-chip-num">5K+</div>
@@ -337,7 +429,7 @@
 
     <div class="hero-wave" aria-hidden="true">
       <svg viewBox="0 0 1440 60" preserveAspectRatio="none" style="height:60px;">
-        <path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="#FFD000"/>
+        <path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="#FFD000" />
       </svg>
     </div>
   </section>
@@ -345,23 +437,55 @@
   <!-- ══ TRUST BAR (Yellow marquee) ═══════════════════════ -->
   <div class="trust-bar" aria-label="Our locations and partners">
     <div class="trust-track" aria-hidden="true">
-      <div class="trust-item"><div class="trust-item-dot"></div><span class="trust-item-name">Sheung Wan Studio</span></div>
-      <div class="trust-item"><div class="trust-item-dot"></div><span class="trust-item-name">Causeway Bay</span></div>
-      <div class="trust-item"><div class="trust-item-dot"></div><span class="trust-item-name">Sai Kung — The Arts Factory</span></div>
-      <div class="trust-item"><div class="trust-item-dot"></div><span class="trust-item-name">Tseung Kwan O</span></div>
-      <div class="trust-item"><div class="trust-item-dot"></div><span class="trust-item-name">20+ Partner Schools</span></div>
-      <div class="trust-item"><div class="trust-item-dot"></div><span class="trust-item-name">Ages 1–12</span></div>
-      <div class="trust-item"><div class="trust-item-dot"></div><span class="trust-item-name">Baby Rave Events</span></div>
-      <div class="trust-item"><div class="trust-item-dot"></div><span class="trust-item-name">Annual Showcase</span></div>
+      <div class="trust-item">
+        <div class="trust-item-dot"></div><span class="trust-item-name">Sheung Wan Studio</span>
+      </div>
+      <div class="trust-item">
+        <div class="trust-item-dot"></div><span class="trust-item-name">Causeway Bay</span>
+      </div>
+      <div class="trust-item">
+        <div class="trust-item-dot"></div><span class="trust-item-name">Sai Kung — The Arts Factory</span>
+      </div>
+      <div class="trust-item">
+        <div class="trust-item-dot"></div><span class="trust-item-name">Tseung Kwan O</span>
+      </div>
+      <div class="trust-item">
+        <div class="trust-item-dot"></div><span class="trust-item-name">20+ Partner Schools</span>
+      </div>
+      <div class="trust-item">
+        <div class="trust-item-dot"></div><span class="trust-item-name">Ages 1–12</span>
+      </div>
+      <div class="trust-item">
+        <div class="trust-item-dot"></div><span class="trust-item-name">Baby Rave Events</span>
+      </div>
+      <div class="trust-item">
+        <div class="trust-item-dot"></div><span class="trust-item-name">Annual Showcase</span>
+      </div>
       <!-- duplicate for seamless loop -->
-      <div class="trust-item" aria-hidden="true"><div class="trust-item-dot"></div><span class="trust-item-name">Sheung Wan Studio</span></div>
-      <div class="trust-item" aria-hidden="true"><div class="trust-item-dot"></div><span class="trust-item-name">Causeway Bay</span></div>
-      <div class="trust-item" aria-hidden="true"><div class="trust-item-dot"></div><span class="trust-item-name">Sai Kung — The Arts Factory</span></div>
-      <div class="trust-item" aria-hidden="true"><div class="trust-item-dot"></div><span class="trust-item-name">Tseung Kwan O</span></div>
-      <div class="trust-item" aria-hidden="true"><div class="trust-item-dot"></div><span class="trust-item-name">20+ Partner Schools</span></div>
-      <div class="trust-item" aria-hidden="true"><div class="trust-item-dot"></div><span class="trust-item-name">Ages 1–12</span></div>
-      <div class="trust-item" aria-hidden="true"><div class="trust-item-dot"></div><span class="trust-item-name">Baby Rave Events</span></div>
-      <div class="trust-item" aria-hidden="true"><div class="trust-item-dot"></div><span class="trust-item-name">Annual Showcase</span></div>
+      <div class="trust-item" aria-hidden="true">
+        <div class="trust-item-dot"></div><span class="trust-item-name">Sheung Wan Studio</span>
+      </div>
+      <div class="trust-item" aria-hidden="true">
+        <div class="trust-item-dot"></div><span class="trust-item-name">Causeway Bay</span>
+      </div>
+      <div class="trust-item" aria-hidden="true">
+        <div class="trust-item-dot"></div><span class="trust-item-name">Sai Kung — The Arts Factory</span>
+      </div>
+      <div class="trust-item" aria-hidden="true">
+        <div class="trust-item-dot"></div><span class="trust-item-name">Tseung Kwan O</span>
+      </div>
+      <div class="trust-item" aria-hidden="true">
+        <div class="trust-item-dot"></div><span class="trust-item-name">20+ Partner Schools</span>
+      </div>
+      <div class="trust-item" aria-hidden="true">
+        <div class="trust-item-dot"></div><span class="trust-item-name">Ages 1–12</span>
+      </div>
+      <div class="trust-item" aria-hidden="true">
+        <div class="trust-item-dot"></div><span class="trust-item-name">Baby Rave Events</span>
+      </div>
+      <div class="trust-item" aria-hidden="true">
+        <div class="trust-item-dot"></div><span class="trust-item-name">Annual Showcase</span>
+      </div>
     </div>
   </div>
 
@@ -377,7 +501,7 @@
             <span class="label" style="color:var(--clr-m-dk);">Little Movers · Ages 1–5</span>
           </div>
           <h2 class="display-md section-title" id="programs-title">
-            Tiny Dancers,<br/>
+            Tiny Dancers,<br />
             <span style="color:var(--clr-m-dk);">Big</span>
             <span style="color:var(--clr-f);"> Adventures!</span> 🌟
           </h2>
@@ -392,19 +516,22 @@
             <div class="sub-program-emoji">🫐</div>
             <div class="sub-program-age">Ages 1 – 2.5 yrs</div>
             <div class="sub-program-name">Blueberries</div>
-            <p class="sub-program-desc">Parent &amp; child together! Sensory exploration, movement to music, and precious bonding time in a safe, joyful space.</p>
+            <p class="sub-program-desc">Parent &amp; child together! Sensory exploration, movement to music, and
+              precious bonding time in a safe, joyful space.</p>
           </div>
           <div class="sub-program-card mango reveal reveal-delay-2">
             <div class="sub-program-emoji">🥭</div>
             <div class="sub-program-age">Ages 2 – 3 yrs</div>
             <div class="sub-program-name">Mangoes</div>
-            <p class="sub-program-desc">First steps into independent dance! Building coordination, social skills, and a lifelong love of movement through creative play.</p>
+            <p class="sub-program-desc">First steps into independent dance! Building coordination, social skills, and a
+              lifelong love of movement through creative play.</p>
           </div>
           <div class="sub-program-card straw reveal reveal-delay-3">
             <div class="sub-program-emoji">🍓</div>
             <div class="sub-program-age">Ages 4 – 5 yrs</div>
             <div class="sub-program-name">Strawberries</div>
-            <p class="sub-program-desc">More structure, more fun! Learning basic dance concepts, rhythm, and expression while building confidence for school life ahead.</p>
+            <p class="sub-program-desc">More structure, more fun! Learning basic dance concepts, rhythm, and expression
+              while building confidence for school life ahead.</p>
           </div>
         </div>
       </div>
@@ -417,7 +544,7 @@
             <span class="label" style="color:var(--clr-l);">Move Monkeys · Ages 6+</span>
           </div>
           <h2 class="display-md section-title">
-            Find Your<br/>
+            Find Your<br />
             <span style="color:var(--clr-l);">Dance</span>
             <span style="color:var(--clr-f);"> Style!</span> 🐒
           </h2>
@@ -481,7 +608,8 @@
   </section>
 
   <!-- ══ HOLIDAY CAMPS ══════════════════════════════════════ -->
-  <section class="how-it-works section-gap" id="camps" aria-labelledby="camps-title" style="background:var(--clr-bg-yellow);">
+  <section class="how-it-works section-gap" id="camps" aria-labelledby="camps-title"
+    style="background:var(--clr-bg-yellow);">
     <div class="container">
       <div class="section-header centered reveal">
         <div class="section-label" style="justify-content:center;">
@@ -490,7 +618,7 @@
           <span class="section-label-bar red"></span>
         </div>
         <h2 class="display-md section-title" id="camps-title">
-          Epic School<br/>
+          Epic School<br />
           <span style="color:var(--clr-f);">Holiday</span>
           <span style="color:var(--clr-m-dk);"> Camps!</span> 🏕️
         </h2>
@@ -554,7 +682,8 @@
       </div>
 
       <div style="text-align:center;margin-top:2.5rem;" class="reveal">
-        <p class="body-md text-muted" style="margin-bottom:1rem;">📅 Book by the day — flexible &amp; family-friendly!</p>
+        <p class="body-md text-muted" style="margin-bottom:1rem;">📅 Book by the day — flexible &amp; family-friendly!
+        </p>
         <a href="#enroll" class="btn btn-red btn-lg" id="camps-enroll-btn">Reserve a Camp Spot!</a>
       </div>
     </div>
@@ -576,13 +705,14 @@
             <span class="label" style="color:var(--clr-l);">Flagship Events</span>
           </div>
           <h2 class="display-md" style="margin-bottom:1rem;color:var(--clr-text);" id="rave-title">
-            Baby Rave<br/>
+            Baby Rave<br />
             <span style="color:var(--clr-f);">Party Like</span>
             <span style="color:var(--clr-l);"> No One's</span>
             <span style="color:var(--clr-m-dk);"> Watching!</span> 🎊
           </h2>
           <p class="body-lg text-muted" style="margin-bottom:1.5rem;">
-            Hong Kong's most exciting family event series! DJ music, dancing, and pure joy for babies, toddlers, and big kids.
+            Hong Kong's most exciting family event series! DJ music, dancing, and pure joy for babies, toddlers, and big
+            kids.
             Themed seasonal editions — every one is unforgettable.
           </p>
 
@@ -590,23 +720,34 @@
             <span class="pill pill-yellow">☀️ Summer Edition</span>
             <span class="pill pill-red">🎃 Halloween Edition</span>
             <span class="pill pill-blue">🎄 Christmas Edition</span>
-            <span class="pill" style="background:linear-gradient(90deg,var(--clr-f),var(--clr-m));color:#fff;">🧧 CNY Edition</span>
+            <span class="pill" style="background:linear-gradient(90deg,var(--clr-f),var(--clr-m));color:#fff;">🧧 CNY
+              Edition</span>
           </div>
 
-          <div style="background:#fff;border:2px solid var(--clr-border);border-radius:var(--r-lg);padding:1.125rem 1.25rem;margin-bottom:1.5rem;display:flex;gap:1.25rem;flex-wrap:wrap;">
+          <div
+            style="background:#fff;border:2px solid var(--clr-border);border-radius:var(--r-lg);padding:1.125rem 1.25rem;margin-bottom:1.5rem;display:flex;gap:1.25rem;flex-wrap:wrap;">
             <div>
-              <div style="font-family:var(--font-display);font-weight:800;font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--clr-text-light);margin-bottom:0.25rem;">Littles Edition</div>
-              <div style="font-family:var(--font-display);font-size:1.1rem;font-weight:900;color:var(--clr-text);">Ages 0 – 4</div>
+              <div
+                style="font-family:var(--font-display);font-weight:800;font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--clr-text-light);margin-bottom:0.25rem;">
+                Littles Edition</div>
+              <div style="font-family:var(--font-display);font-size:1.1rem;font-weight:900;color:var(--clr-text);">Ages
+                0 – 4</div>
             </div>
             <div style="width:1px;background:var(--clr-border);"></div>
             <div>
-              <div style="font-family:var(--font-display);font-weight:800;font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--clr-text-light);margin-bottom:0.25rem;">Big Kids Edition</div>
-              <div style="font-family:var(--font-display);font-size:1.1rem;font-weight:900;color:var(--clr-text);">Ages 4+</div>
+              <div
+                style="font-family:var(--font-display);font-weight:800;font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--clr-text-light);margin-bottom:0.25rem;">
+                Big Kids Edition</div>
+              <div style="font-family:var(--font-display);font-size:1.1rem;font-weight:900;color:var(--clr-text);">Ages
+                4+</div>
             </div>
             <div style="width:1px;background:var(--clr-border);"></div>
             <div>
-              <div style="font-family:var(--font-display);font-weight:800;font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--clr-text-light);margin-bottom:0.25rem;">Venue</div>
-              <div style="font-family:var(--font-display);font-size:1.1rem;font-weight:900;color:var(--clr-text);">Partner Venues HK</div>
+              <div
+                style="font-family:var(--font-display);font-weight:800;font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--clr-text-light);margin-bottom:0.25rem;">
+                Venue</div>
+              <div style="font-family:var(--font-display);font-size:1.1rem;font-weight:900;color:var(--clr-text);">
+                Partner Venues HK</div>
             </div>
           </div>
           <a href="#enroll" class="btn btn-blue btn-lg" id="rave-btn">Get Baby Rave Tickets!</a>
@@ -625,7 +766,7 @@
             <span class="label" style="color:var(--clr-f);">Year-End Performance</span>
           </div>
           <h2 class="display-md" style="margin-bottom:1rem;color:var(--clr-text);" id="showcase-title">
-            Annual<br/>
+            Annual<br />
             <span style="color:var(--clr-f);">Showcase</span>
             <span style="color:var(--clr-l);"> 2026</span> 🏆
           </h2>
@@ -639,20 +780,32 @@
           </p>
           <ul style="display:flex;flex-direction:column;gap:0.75rem;margin-bottom:2rem;">
             <li style="display:flex;align-items:center;gap:0.75rem;font-size:0.95rem;color:var(--clr-text-muted);">
-              <span style="width:22px;height:22px;background:var(--clr-f);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span
+                style="width:22px;height:22px;background:var(--clr-f);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5"
+                  aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
               </span>
               Professional stage &amp; lighting at a prestigious HK venue
             </li>
             <li style="display:flex;align-items:center;gap:0.75rem;font-size:0.95rem;color:var(--clr-text-muted);">
-              <span style="width:22px;height:22px;background:var(--clr-l);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span
+                style="width:22px;height:22px;background:var(--clr-l);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5"
+                  aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
               </span>
               All ages &amp; programs perform — from Blueberries to Move Monkeys!
             </li>
             <li style="display:flex;align-items:center;gap:0.75rem;font-size:0.95rem;color:var(--clr-text-muted);">
-              <span style="width:22px;height:22px;background:var(--clr-m-dk);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span
+                style="width:22px;height:22px;background:var(--clr-m-dk);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5"
+                  aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
               </span>
               Also: Disney Parade performance opportunities throughout the year!
             </li>
@@ -676,7 +829,7 @@
           <span class="section-label-bar red"></span>
         </div>
         <h2 class="display-md section-title" id="hiw-title">
-          Easy as<br/>
+          Easy as<br />
           <span style="color:var(--clr-f);">1</span>
           <span style="color:var(--clr-m-dk);">-2</span>
           <span style="color:var(--clr-l);">-3!</span> 🎯
@@ -686,27 +839,35 @@
         <div class="step-card reveal">
           <div class="step-num">01</div>
           <h3 class="step-title">🎵 Pick a Class</h3>
-          <p class="step-desc">Browse our programs by age — Little Movers (1–5) or Move Monkeys (6+). Not sure? Chat with us on WhatsApp and we'll help you find the perfect fit!</p>
+          <p class="step-desc">Browse our programs by age — Little Movers (1–5) or Move Monkeys (6+). Not sure? Chat
+            with us on WhatsApp and we'll help you find the perfect fit!</p>
         </div>
         <div class="step-arrow" aria-hidden="true">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--clr-f)" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--clr-f)" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
         </div>
         <div class="step-card reveal reveal-delay-2">
           <div class="step-num">02</div>
           <h3 class="step-title">💬 WhatsApp Us</h3>
-          <p class="step-desc">Message us on WhatsApp (+852 55 778 047) or fill in the online form. We'll confirm your free trial spot within a few hours!</p>
+          <p class="step-desc">Message us on WhatsApp (+852 55 778 047) or fill in the online form. We'll confirm your
+            free trial spot within a few hours!</p>
         </div>
         <div class="step-arrow" aria-hidden="true">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--clr-l)" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--clr-l)" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
         </div>
         <div class="step-card reveal reveal-delay-4">
           <div class="step-num">03</div>
           <h3 class="step-title">🎉 Dance Away!</h3>
-          <p class="step-desc">Show up, have an absolute blast, and fall in love with dance. We do the rest — just bring the energy and watch your child shine!</p>
+          <p class="step-desc">Show up, have an absolute blast, and fall in love with dance. We do the rest — just bring
+            the energy and watch your child shine!</p>
         </div>
       </div>
       <div style="text-align:center;margin-top:2.75rem;" class="reveal">
-        <a href="https://wa.me/85255778047" target="_blank" rel="noopener" class="btn btn-red btn-lg" id="hiw-whatsapp-btn">
+        <a href="https://wa.me/85255778047" target="_blank" rel="noopener" class="btn btn-red btn-lg"
+          id="hiw-whatsapp-btn">
           💬 WhatsApp Us to Book!
         </a>
       </div>
@@ -722,7 +883,7 @@
           <span class="label" style="color:var(--clr-m-dk);">For Schools &amp; Kindergartens</span>
         </div>
         <h2 class="display-md section-title" id="schools-title">
-          We Come<br/>
+          We Come<br />
           <span style="color:var(--clr-m-dk);">To</span>
           <span style="color:var(--clr-f);"> Your</span>
           <span style="color:var(--clr-l);"> School!</span> 🏫
@@ -737,22 +898,26 @@
         <div class="school-card reveal reveal-delay-1">
           <div class="school-card-icon">🏫</div>
           <div class="school-card-title">School Workshops</div>
-          <p class="school-card-desc">One-off or recurring curriculum-aligned dance workshops delivered in-school. We bring the music, the moves, and all the energy!</p>
+          <p class="school-card-desc">One-off or recurring curriculum-aligned dance workshops delivered in-school. We
+            bring the music, the moves, and all the energy!</p>
         </div>
         <div class="school-card reveal reveal-delay-2">
           <div class="school-card-icon">🎒</div>
           <div class="school-card-title">After-School Clubs</div>
-          <p class="school-card-desc">Regular after-school dance sessions running throughout the term. Kids get to move more, stress less, and build lasting friendships.</p>
+          <p class="school-card-desc">Regular after-school dance sessions running throughout the term. Kids get to move
+            more, stress less, and build lasting friendships.</p>
         </div>
         <div class="school-card reveal reveal-delay-3">
           <div class="school-card-icon">🌱</div>
           <div class="school-card-title">Kindergarten Programs</div>
-          <p class="school-card-desc">Age-perfect classes for kinders — nurturing movement, creativity, and social development through joyful dance play.</p>
+          <p class="school-card-desc">Age-perfect classes for kinders — nurturing movement, creativity, and social
+            development through joyful dance play.</p>
         </div>
       </div>
 
       <div style="text-align:center;margin-top:2.5rem;" class="reveal">
-        <a href="mailto:info@moveforlife.asia" class="btn btn-yellow btn-lg" id="schools-enquire-btn">Enquire for Your School</a>
+        <a href="mailto:info@moveforlife.asia" class="btn btn-yellow btn-lg" id="schools-enquire-btn">Enquire for Your
+          School</a>
       </div>
     </div>
   </section>
@@ -760,20 +925,22 @@
   <!-- ══ KIDS PARTIES ══════════════════════════════════════ -->
   <section class="section-gap" id="parties" aria-labelledby="parties-title" style="background:var(--clr-bg-red);">
     <div class="container">
-      <div class="section-header centered reveal" style="text-align:center;display:flex;flex-direction:column;align-items:center;">
+      <div class="section-header centered reveal"
+        style="text-align:center;display:flex;flex-direction:column;align-items:center;">
         <div class="section-label" style="justify-content:center;">
           <span class="section-label-bar red"></span>
           <span class="label" style="color:var(--clr-f);">Kids Parties</span>
           <span class="section-label-bar red"></span>
         </div>
         <h2 class="display-md section-title" id="parties-title">
-          The Most Epic<br/>
+          The Most Epic<br />
           <span style="color:var(--clr-f);">Birthday</span>
           <span style="color:var(--clr-m-dk);"> Party</span>
           <span style="color:var(--clr-l);"> Ever!</span> 🎂
         </h2>
         <p class="body-lg section-subtitle text-muted">
-          We come to YOUR venue! Professional instructors, DJ music, and an unforgettable dance party experience. Ages 3–12, up to 25 kids.
+          We come to YOUR venue! Professional instructors, DJ music, and an unforgettable dance party experience. Ages
+          3–12, up to 25 kids.
         </p>
       </div>
 
@@ -785,7 +952,8 @@
           <div class="program-card-content">
             <div class="program-card-tag">Most Popular</div>
             <h3 class="program-card-title">Disco Dance Party</h3>
-            <p class="program-card-desc">Full-on disco vibes, DJ tunes, and non-stop dancing. The ultimate birthday party!</p>
+            <p class="program-card-desc">Full-on disco vibes, DJ tunes, and non-stop dancing. The ultimate birthday
+              party!</p>
             <a href="#enroll" class="program-card-link">Book Now →</a>
           </div>
         </article>
@@ -797,7 +965,8 @@
           <div class="program-card-content">
             <div class="program-card-tag">Creative</div>
             <h3 class="program-card-title">Dance &amp; Paint Party</h3>
-            <p class="program-card-desc">Dance AND create! Kids paint, move, and express themselves in one colorful celebration.</p>
+            <p class="program-card-desc">Dance AND create! Kids paint, move, and express themselves in one colorful
+              celebration.</p>
             <a href="#enroll" class="program-card-link">Book Now →</a>
           </div>
         </article>
@@ -809,15 +978,18 @@
           <div class="program-card-content">
             <div class="program-card-tag">Sheung Wan Studio</div>
             <h3 class="program-card-title">Venue Hire</h3>
-            <p class="program-card-desc">Book our beautiful Sheung Wan studio for your own event, party, or celebration!</p>
+            <p class="program-card-desc">Book our beautiful Sheung Wan studio for your own event, party, or celebration!
+            </p>
             <a href="#enroll" class="program-card-link">Enquire →</a>
           </div>
         </article>
       </div>
 
       <div style="text-align:center;margin-top:2rem;" class="reveal">
-        <p class="body-sm text-muted" style="margin-bottom:1rem;">✨ Add-ons: Face Glitter · Temporary Tattoos · Themed Decorations</p>
-        <a href="https://wa.me/85255778047" target="_blank" rel="noopener" class="btn btn-yellow btn-lg" id="parties-enquire-btn">💬 Enquire on WhatsApp</a>
+        <p class="body-sm text-muted" style="margin-bottom:1rem;">✨ Add-ons: Face Glitter · Temporary Tattoos · Themed
+          Decorations</p>
+        <a href="https://wa.me/85255778047" target="_blank" rel="noopener" class="btn btn-yellow btn-lg"
+          id="parties-enquire-btn">💬 Enquire on WhatsApp</a>
       </div>
     </div>
   </section>
@@ -856,14 +1028,15 @@
       <div class="cta-banner-content reveal">
         <div style="font-size:3rem;margin-bottom:1rem;" aria-hidden="true">🎶</div>
         <h2 class="cta-banner-title" id="cta-title">
-          Ready to<br/>Start Dancing?
+          Ready to<br />Start Dancing?
         </h2>
         <p class="cta-banner-subtitle">
           Book a completely FREE trial class — no commitment, no pressure.
           Just pure dance joy. WhatsApp us or fill in the form!
         </p>
         <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2rem;">
-          <a href="https://wa.me/85255778047" target="_blank" rel="noopener" class="btn btn-red btn-lg" id="cta-whatsapp-btn">
+          <a href="https://wa.me/85255778047" target="_blank" rel="noopener" class="btn btn-red btn-lg"
+            id="cta-whatsapp-btn">
             💬 WhatsApp +852 55 778 047
           </a>
           <a href="mailto:info@moveforlife.asia" class="btn btn-outline-dark btn-lg" id="cta-email-btn">
@@ -885,16 +1058,29 @@
             <span class="footer-logo-letter footer-f">F</span>
             <span class="footer-logo-letter footer-l">L</span>
           </div>
-          <p>Move For Life — Hong Kong's most joyful children's dance school. Dance classes, holiday camps, Baby Rave events, kids parties &amp; school programs. Ages 1–12.</p>
+          <p>Move For Life — Hong Kong's most joyful children's dance school. Dance classes, holiday camps, Baby Rave
+            events, kids parties &amp; school programs. Ages 1–12.</p>
           <div class="footer-socials" aria-label="Social media">
             <a href="#" class="footer-social" aria-label="Facebook">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+              </svg>
             </a>
             <a href="#" class="footer-social" aria-label="Instagram">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
             </a>
             <a href="#" class="footer-social" aria-label="YouTube">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.58C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.58C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z" />
+                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none" />
+              </svg>
             </a>
           </div>
         </div>
@@ -913,18 +1099,19 @@
         <div>
           <div class="footer-col-title">Events &amp; More</div>
           <ul class="footer-links">
-            <li><a href="#baby-rave"  class="footer-link">🎉 Baby Rave</a></li>
-            <li><a href="#showcase"   class="footer-link">🏆 Annual Showcase</a></li>
-            <li><a href="#camps"      class="footer-link">🏕️ Holiday Camps</a></li>
-            <li><a href="#parties"    class="footer-link">🎂 Kids Parties</a></li>
-            <li><a href="#schools"    class="footer-link">🏫 School Programs</a></li>
+            <li><a href="#baby-rave" class="footer-link">🎉 Baby Rave</a></li>
+            <li><a href="#showcase" class="footer-link">🏆 Annual Showcase</a></li>
+            <li><a href="#camps" class="footer-link">🏕️ Holiday Camps</a></li>
+            <li><a href="#parties" class="footer-link">🎂 Kids Parties</a></li>
+            <li><a href="#schools" class="footer-link">🏫 School Programs</a></li>
           </ul>
         </div>
 
         <div>
           <div class="footer-col-title">Contact Us</div>
           <ul class="footer-links">
-            <li><a href="https://wa.me/85255778047" target="_blank" rel="noopener" class="footer-link">💬 WhatsApp: +852 55 778 047</a></li>
+            <li><a href="https://wa.me/85255778047" target="_blank" rel="noopener" class="footer-link">💬 WhatsApp: +852
+                55 778 047</a></li>
             <li><a href="mailto:info@moveforlife.asia" class="footer-link">✉ info@moveforlife.asia</a></li>
             <li class="footer-link" style="cursor:default;">🕐 Mon–Fri · 10am–3pm</li>
             <li><a href="#locations" class="footer-link">📍 4 HK Locations</a></li>
@@ -958,8 +1145,8 @@
     const hamburger = document.getElementById('hamburger');
     const mobileMenu = document.getElementById('mobileMenu');
     const mobileClose = document.getElementById('mobileClose');
-    function openMobile() { mobileMenu.classList.add('open'); hamburger.setAttribute('aria-expanded','true'); document.body.style.overflow='hidden'; }
-    function closeMobile() { mobileMenu.classList.remove('open'); hamburger.setAttribute('aria-expanded','false'); document.body.style.overflow=''; }
+    function openMobile() { mobileMenu.classList.add('open'); hamburger.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; }
+    function closeMobile() { mobileMenu.classList.remove('open'); hamburger.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; }
     hamburger.addEventListener('click', openMobile);
     mobileClose.addEventListener('click', closeMobile);
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMobile(); });
@@ -1012,4 +1199,5 @@
     }
   </script>
 </body>
+
 </html>
